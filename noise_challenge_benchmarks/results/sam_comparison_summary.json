@@ -1,0 +1,14 @@
+{
+    "sam": {
+        "final_acc": 89.91,
+        "final_loss": 0.34620540771484376,
+        "avg_epoch_time": 4.953303813934326,
+        "description": "SAM (Synaptic Alignment / NeuroSGD) with learnable V modulation matrices"
+    },
+    "standard_bp": {
+        "final_acc": 97.45,
+        "final_loss": 0.07871233475087211,
+        "avg_epoch_time": 4.427096366882324,
+        "description": "Standard PyTorch Backpropagation with SGD"
+    }
+}

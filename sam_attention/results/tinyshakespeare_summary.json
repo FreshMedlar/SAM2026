@@ -1,0 +1,14 @@
+{
+    "sam_attention": {
+        "final_train_loss": 2.9574155807495117,
+        "final_val_loss": 3.0219822692871094,
+        "total_time_s": 8.509072542190552,
+        "ms_per_step": 8.509072542190552
+    },
+    "standard_bp": {
+        "final_train_loss": 1.7984135150909424,
+        "final_val_loss": 1.9182270526885987,
+        "total_time_s": 5.25855016708374,
+        "ms_per_step": 5.25855016708374
+    }
+}
